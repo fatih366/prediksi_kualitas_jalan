@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+vendor/
+*.h5
+*.keras
+quizlab/
+/index.php
+.vscode/
