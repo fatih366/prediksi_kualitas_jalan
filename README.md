@@ -10,6 +10,23 @@
 | 2 | Jafar | F1G125034 |
 | 3 | Fatihah Maulana | F1G125031 |
 
+
+---
+
+
+## 📂 Dokumentasi Project
+
+| No. | Jenis Dokumentasi | File / Link |
+|:---:|---|---|
+| 1 | 📄 Link materi | [Lihat Google drive](https://drive.google.com/drive/folders/1PagNdryyscJQppDcicrouVa6xhl15-7s?usp=sharing) |
+| 2 | 🎥 Video Presentasi | [Tonton di YouTube](https://youtu.be/tmiqOxw_C3k?si=nO2NzNsvMGXFhh91) |
+| 3 | 📊 Dataset | [Akses Dataset](LINK_DATASET) |
+
+---
+
+
+
+
 Proyek ini membangun model *supervised classification* untuk mengenali kondisi permukaan jalan dari foto ke dalam tiga kelas, yaitu **berlubang**, **jalan normal**, dan **retak**. Model berupa *Convolutional Neural Network* (CNN) tiga blok konvolusi yang dibangun dari awal, dilatih dengan data yang dibagi tanpa kebocoran (*data leakage*), lalu dievaluasi pada data uji terpisah hingga mencapai akurasi **89,19%**.
 
 ## 📌 Latar Belakang
