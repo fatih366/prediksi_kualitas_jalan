@@ -2,11 +2,13 @@
 
 **By Kelompok 9**
 
-### 👥 Anggota Kelompok:
+### 👥 Anggota Kelompok 9
 
-- [Kenzo William]([F1G125036])
-- [Jafar]([F1G125034])
-- [Fatihah Maulana]([F1G125031])
+| No. | Nama Anggota | NIM |
+|:---:|---|:---:|
+| 1 | Kenzo William | F1G125036 |
+| 2 | Jafar | F1G125034 |
+| 3 | Fatihah Maulana | F1G125031 |
 
 Proyek ini membangun model *supervised classification* untuk mengenali kondisi permukaan jalan dari foto ke dalam tiga kelas, yaitu **berlubang**, **jalan normal**, dan **retak**. Model berupa *Convolutional Neural Network* (CNN) tiga blok konvolusi yang dibangun dari awal, dilatih dengan data yang dibagi tanpa kebocoran (*data leakage*), lalu dievaluasi pada data uji terpisah hingga mencapai akurasi **89,19%**.
 
